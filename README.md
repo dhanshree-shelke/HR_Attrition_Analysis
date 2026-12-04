@@ -32,8 +32,7 @@ Attrition is high and unevenly distributed, but its segments, drivers and relati
 |------|-------|
 | MySQL | Table creation, data loading, attrition queries |
 | Power BI | Interactive dashboard |
-| Tableau | Dashboard |
-| Excel | Dataset (HR_2) |
+| Tableau | Dashboard | Dataset (HR_2) |
 
 ## Dataset
 Two datasets of 50,000 records each (`HR_1.csv`, `HR_2.xlsx`) with 36 columns, including EmpID, Age, Attrition, Department, JobRole, MonthlyIncome, OverTime, StockOptionLevel, BusinessTravel, MaritalStatus, JobLevel, DistanceFromHome, YearsAtCompany and YearsSinceLastPromotion.
@@ -46,7 +45,6 @@ Two datasets of 50,000 records each (`HR_1.csv`, `HR_2.xlsx`) with 36 columns, i
 | `HR_Attrition_SQL_Queries.sql` | MySQL table, data load and attrition analysis queries |
 | `HR_Analytics_PowerBI.pbix` | Power BI dashboard |
 | `HR_Attrition_Tableau.twbx` | Tableau dashboard |
-| `HR_Project_Presentation.pptx` | Project presentation: business problem, goals and KPIs |
 
 ## SQL Analysis
 The SQL file creates the `HRCleanedData` table, loads both datasets, and calculates employee count, leavers and attrition rate by:
