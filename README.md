@@ -5,11 +5,14 @@ Employee attrition is a recurring cost and a strategic risk: every exit brings r
 
 ## Dashboard Screenshots
 
-### Power BI
-![Power BI Dashboard](PowerBI_Dashboard.png)
+### Power BI Dashboard 1
+![Power BI Dashboard 1](PowerBI_Dashboard1.png)
 
-### Tableau
-![Tableau Dashboard](Tableau_Dashboard.png)
+### Power BI Dashboard 2
+![Power BI Dashboard 2](PowerBI_Dashboard2.png)
+
+### Power BI Dashboard 3
+![Power BI Dashboard 3](PowerBI_Dashboard3.png)
 
 ## Problem Statement
 Attrition is high and unevenly distributed, but its segments, drivers and relationships are not quantified, so retention action cannot be prioritised or measured.
